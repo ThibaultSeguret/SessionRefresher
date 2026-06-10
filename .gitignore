@@ -1,0 +1,10 @@
+# Local runtime artifacts — never committed
+*.log
+.DS_Store
+
+# Rendered launchd plist lives in ~/Library/LaunchAgents, not in the repo
+com.sessionrefresher.anchor.plist
+
+# Auto-generated locally by ~/.claude project-doc tooling (embeds local paths)
+ARCHITECTURE.md
+.claude/
